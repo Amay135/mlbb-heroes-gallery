@@ -1,12 +1,35 @@
-# React + Vite
+# Mobile Legends Heroes Gallery
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Aplikasi web sederhana yang menampilkan galeri hero dari game **Mobile Legends: Bang Bang (MLBB)**. Proyek ini memuat gambar, nama, dan deskripsi singkat dari berbagai hero populer.
 
-Currently, two official plugins are available:
+## Fitur
+* **Grid Layout Responsif:** Menampilkan kartu hero dalam format *grid* yang menyesuaikan dengan ukuran layar perangkat (menggunakan utilitas CSS).
+* **Daftar Hero Dinamis:** Data hero dirender secara dinamis dari file terpisah (`data.jsx`), sehingga mudah untuk ditambah atau diperbarui.
+* **Desain Kartu Menarik:** Setiap hero ditampilkan di dalam kartu (*card*) khusus lengkap dengan ilustrasi visual dan teks deskripsi.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Teknologi yang Digunakan
+Proyek ini dibangun menggunakan modern *frontend stack*:
+* **React.js** - Library JavaScript utama.
+* **Vite** - *Build tool* yang sangat cepat untuk environment React.
+* **Bootstrap** - Digunakan untuk fondasi *styling* tambahan.
+* **CSS Classes (Tailwind-style)** - Penggunaan *utility classes* untuk mengatur layout (*grid*, *margin*, *padding*) dan desain antarmuka.
 
-## Expanding the ESLint configuration
+## Struktur Folder
+Berdasarkan *tree* proyek, berikut adalah struktur utama direktori:
 
-If you are developing a production application, we recommend using TypeScript and enable type-aware lint rules. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+```text
+ML-HEROES/
+├── public/
+├── src/
+│   ├── assets/
+│   ├── App.css
+│   ├── App.jsx        # Komponen utama aplikasi
+│   ├── data.jsx       # Tempat penyimpanan data hero (mock data)
+│   ├── HeroCard.jsx   # Komponen UI untuk kartu hero tunggal
+│   ├── index.css      # CSS Global
+│   └── main.jsx       # Entry point React
+├── index.html
+├── package.json
+└── vite.config.js     # Konfigurasi Vite
+```
+
